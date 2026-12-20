@@ -1,0 +1,6 @@
+eureka:
+  instance:
+    hostname: localhost
+  server:
+    # Drop stopped services quickly while developing.
+    enable-self-preservation: false

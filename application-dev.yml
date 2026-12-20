@@ -1,0 +1,4 @@
+# Shared by every service when running on a developer machine.
+logging:
+  level:
+    com.site.ketero: DEBUG

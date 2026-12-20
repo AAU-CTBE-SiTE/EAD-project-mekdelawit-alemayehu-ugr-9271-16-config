@@ -1,0 +1,8 @@
+server:
+  port: 8761
+
+eureka:
+  client:
+    # This is the registry itself, so it does not register with or read from another one.
+    register-with-eureka: false
+    fetch-registry: false

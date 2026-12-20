@@ -1,0 +1,4 @@
+# Shared by every service when running in Docker Compose.
+logging:
+  level:
+    com.site.ketero: INFO
